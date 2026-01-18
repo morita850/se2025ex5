@@ -7,5 +7,6 @@ int main(void) {
     printf("%c", str[i]);
     i++;
   }
+  printf("\n%d", i);
   return 0;
 }
